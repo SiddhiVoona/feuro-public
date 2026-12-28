@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# private or machine-local data
+data/
+*.sqlite
+*.sqlite-*
+.claude/settings.local.json
+cache/
+dist/
+logs/
+*.csv
+*.parquet
+*.npy
+*.ipynb
+
+# noise
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
